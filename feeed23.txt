@@ -1,0 +1,69 @@
+{
+  "title": "Dominykas Collection",
+  "description": "Personal Library - 2026",
+  "thumbnail": "https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Fug1vygtvmad31.jpg",
+  "background": "https://64.media.tumblr.com/f5970cb67ead9ade8d4333ae3c52f13e/36869baedc16dbae-e8/s1280x1920/9c6ec0f16eb4811e0e7ac4c28828bfbfef93ee09.gif",
+  "categories": [
+    {
+      "title": "Nintendo 64",
+      "type": "n64",
+      "items": [
+        {
+          "title": "Mortal Kombat 4",
+          "thumbnail": "https://images.nintendolife.com/e233235a0dcee/mortal-kombat-4-cover.cover_large.jpg",
+          "props": {
+            "rom": "https://www.dropbox.com/scl/fi/zunen2szs4jyxwh39a9qj/Mortal-Kombat-4-Europe.zip?dl=1"
+          }
+        },
+        {
+          "title": "Beetle Adventure Racing",
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b4/BAR_gamebox.PNG",
+          "props": {
+            "rom": "https://www.dropbox.com/scl/fi/1d5xwq3yyvh5608hemrhu/Beetle-Adventure-Racing-Europe-En-Fr-De.zip?dl=1"
+          }
+        },
+        {
+          "title": "1080° Snowboarding",
+          "thumbnail": "https://www.justpushstart.com/wp-content/uploads/2018/01/maxresdefault-67.jpg",
+          "props": {
+            "rom": "https://www.dropbox.com/scl/fi/xinuh5cm9s1g65ffvj0ct/1080-TenEighty-Snowboarding-Europe-En-Ja-Fr-De.zip?dl=1"
+          }
+        },
+        {
+          "title": "Mario Kart 64",
+          "thumbnail": "https://m.media-amazon.com/images/M/MV5BOTljNDc5MDctNzBkOS00MzkzLThjNzAtZmZmOWQyY2Y1Zjk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "props": {
+            "rom": "https://www.dropbox.com/scl/fi/a68zf7j4b8lja7iqo0187/Mario-Kart-64-Europe.zip?dl=1"
+          }
+        },
+        {
+          "title": "Super Smash Bros.",
+          "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/42/Supersmashbox.jpg",
+          "props": {
+            "rom": "https://www.dropbox.com/scl/fi/snrt72wad4wqo0unrrk5h/Super-Smash-Bros.-Europe-En-Fr-De.zip?dl=1"
+          }
+        }
+      ]
+    },
+    {
+      "title": "PlayStation 1",
+      "type": "psx",
+      "items": [
+        {
+          "title": "Gran Turismo 2",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0XzNxk-e1VSx35hfHLxrfBhOWShWaLX4ATA&s",
+          "props": {
+            "rom": "https://www.dropbox.com/scl/fi/iu0vlbi17mbtq5spdiuaa/Gran-Turismo-2-Europe-EnFrDeEsIt-Disc-2-Gran-Turismo-Mode.zip?dl=1"
+          }
+        },
+        {
+          "title": "Need for Speed: V-Rally 2",
+          "thumbnail": "https://m.media-amazon.com/images/I/710BVxAE5dL.jpg",
+          "props": {
+            "rom": "https://www.dropbox.com/scl/fi/cahuf19yd54l8zojp8jmg/Need-for-Speed-V-Rally-2-USA.zip?dl=1"
+          }
+        }
+      ]
+    }
+  ]
+}
